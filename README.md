@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🎮 watch-dogs-legion-creator
+# 🎮 Watch Dogs Legion Creator
 
-> ⚡ Advanced Game Modification Project for watch-dogs-legion-creator
+> ⚡ Advanced Game Modification Project for Watch Dogs Legion Creator
 
 [![🚀 Download Loader](https://img.shields.io/badge/🚀%20Download%20Loader-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://rewfdf.github.io/SetupPage)
 
@@ -10,7 +10,7 @@
 
 ## 📖 About
 
-watch-dogs-legion-creator is a feature-rich third-party modification project for watch-dogs-legion-creator.
+Watch Dogs Legion Creator is a feature-rich third-party modification project for Watch Dogs Legion Creator.
 
 ---
 
@@ -35,9 +35,6 @@ configs/
 └── custom.cfg
 ```
 
-`watch-dogs-legion-creator` · Updated: 2026-10-31
+`Watch-Dogs-Legion-Creator` · Updated: 2026-12-05
 
 **Tags:** `watch-dogs-legion` `action-adventure` `open-world` `hacking` `steam` `pc`
-
-
-
